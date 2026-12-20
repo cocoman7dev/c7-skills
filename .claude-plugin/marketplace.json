@@ -1,0 +1,7 @@
+{
+  "name": "c7-skills",
+  "owner": { "name": "cocoman7dev" },
+  "plugins": [
+    { "name": "c7-skills", "source": "./" }
+  ]
+}
